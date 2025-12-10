@@ -4,11 +4,11 @@ import HandTrackingModule as htm
 import time
 import autopy
 
-##########################
+
 wCam, hCam = 640, 480
 frameR = 100  # Frame Reduction
 smoothening = 5
-##########################
+
 
 pTime = 0
 plocX,plocY=0,0
