@@ -4,7 +4,7 @@ import HandTrackingModule as htm
 import time
 import autopy
 
-
+#hello guys this is a code for controlling mouse using hand gestures
 wCam, hCam = 640, 480
 frameR = 100  # Frame Reduction
 smoothening = 5
